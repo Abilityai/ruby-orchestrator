@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "mcp-metricool": {
-      "command": "npx",
-      "args": ["-y", "mcp-metricool"],
+      "command": "uvx",
+      "args": ["mcp-metricool@1.1.9"],
       "env": {
         "METRICOOL_USER_TOKEN": "${METRICOOL_USER_TOKEN}",
         "METRICOOL_USER_ID": "${METRICOOL_USER_ID}"
